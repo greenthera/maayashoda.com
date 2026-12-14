@@ -28,7 +28,7 @@ export default function FaqsPage() {
 
   return (
     <>
-      <PageHead title={t.faqs.title} />
+      <PageHead title={t.faqs.title} description={t.faqs.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto max-w-[1280px] px-5 pb-18 pt-18">

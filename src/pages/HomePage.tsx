@@ -38,7 +38,7 @@ export default function HomePage() {
 
   return (
     <>
-      <PageHead title={t.home.title} />
+      <PageHead title={t.home.title} description={t.home.heroLead} />
 
       <section className="bg-paper border-border animate-fade-up relative overflow-hidden border-b">
         <div aria-hidden="true" className="pointer-events-none absolute -right-[14%] -top-[42%] hidden aspect-square w-[760px] lg:block">

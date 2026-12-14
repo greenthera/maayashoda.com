@@ -10,7 +10,7 @@ export default function NotFoundPage() {
 
   return (
     <>
-      <PageHead title={t.notFound.title} />
+      <PageHead title={t.notFound.title} noindex />
       <section className="bg-paper animate-fade-up flex min-h-[68vh] items-center" style={ringStyle()}>
         <div className="mx-auto w-full max-w-[1280px] px-5 py-20">
           <div className="flex max-w-[620px] flex-col gap-6.5">

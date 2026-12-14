@@ -26,7 +26,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <PageHead title={t.contact.title} />
+      <PageHead title={t.contact.title} description={t.contact.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto max-w-[1280px] px-4 pb-14 pt-12 sm:px-5 sm:pb-18 sm:pt-18">

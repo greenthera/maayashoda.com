@@ -13,7 +13,7 @@ export default function DonorPage() {
 
   return (
     <>
-      <PageHead title={t.donor.title} />
+      <PageHead title={t.donor.title} description={t.donor.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b">
         <div className="mx-auto max-w-[1280px] px-4 pb-14 pt-10 sm:px-5 sm:pb-20 sm:pt-14">

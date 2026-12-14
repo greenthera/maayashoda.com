@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite-react-ssg build",
-    "postbuild": "node -e \"require('fs').copyFileSync('dist/404/index.html','dist/404.html')\"",
+    "postbuild": "node -e \"require('fs').copyFileSync('dist/404/index.html','dist/404.html')\" && node scripts/charset-first.mjs && node scripts/generate-sitemap.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "predeploy": "npm run build",

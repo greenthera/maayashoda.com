@@ -12,7 +12,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <PageHead title={t.about.title} />
+      <PageHead title={t.about.title} description={t.about.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-11 px-5 pb-16 pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">

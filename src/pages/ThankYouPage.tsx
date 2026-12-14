@@ -13,7 +13,7 @@ function ThankYouPage({ doc }: { doc: ThanksDoc }) {
 
   return (
     <>
-      <PageHead title={doc.title} />
+      <PageHead title={doc.title} description={doc.lead} noindex />
       <section className="bg-surface-1 animate-fade-up flex min-h-[70vh] items-center" style={ringStyle()}>
         <div className="mx-auto w-full max-w-[1280px] px-5 py-20">
           <div className="mx-auto flex max-w-[680px] flex-col gap-7">

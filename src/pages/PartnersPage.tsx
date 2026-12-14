@@ -14,7 +14,7 @@ export default function PartnersPage() {
 
   return (
     <>
-      <PageHead title={t.partners.title} />
+      <PageHead title={t.partners.title} description={t.partners.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-10 px-5 pb-16 pt-14 sm:pt-16 lg:grid-cols-[1fr_auto] lg:gap-16">

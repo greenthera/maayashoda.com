@@ -14,7 +14,7 @@ export default function SupportPage() {
 
   return (
     <>
-      <PageHead title={t.support.title} />
+      <PageHead title={t.support.title} description={t.support.lead} />
 
       <section className="bg-surface-1 border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto max-w-[1280px] px-4 pb-14 pt-12 sm:px-5 sm:pb-20 sm:pt-18">

@@ -14,7 +14,7 @@ export default function VanPage() {
 
   return (
     <>
-      <PageHead title={t.van.title} />
+      <PageHead title={t.van.title} description={t.van.lead} />
 
       <section className="bg-paper border-border animate-fade-up border-b" style={ringStyle()}>
         <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-11 px-5 pb-18 pt-16 lg:grid-cols-[1.15fr_0.85fr]">
