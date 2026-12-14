@@ -2,8 +2,7 @@ import { useState, type ChangeEvent, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useLanguage } from "../../i18n/LanguageProvider";
 import { CheckboxField, RadioGroupField, SelectField, TextField, TextareaField } from "./fields";
-import { submitDonorInterestToGoogleForm } from "./donorGoogleForm";
-import { submitContactEnquiryToGoogleForm } from "./contactGoogleForm";
+import { submitContactEnquiryToGoogleForm, submitDonorInterestToGoogleForm } from "./contactGoogleForm";
 
 export type FormVariant = "donor" | "support" | "contact";
 
