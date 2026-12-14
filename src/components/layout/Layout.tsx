@@ -4,7 +4,7 @@ import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { LoadingBar } from "./LoadingBar";
 import { ScrollManager } from "./ScrollManager";
-import { SocialLinks } from "../ui/SocialLinks";
+// import { SocialLinks } from "../ui/SocialLinks"; // used by the hidden social strip below
 
 export function Layout() {
   return (
@@ -17,12 +17,15 @@ export function Layout() {
       >
         Skip to content
       </a>
+      {/* "Follow the initiative" social strip hidden until the social links are ready.
+          To restore: uncomment this block and the SocialLinks import above.
       <div className="bg-brand">
         <div className="mx-auto flex h-9 max-w-[1280px] items-center justify-between gap-3 px-4 sm:px-5">
           <span className="text-white text-[11.5px] font-semibold uppercase tracking-[0.08em]">Follow the initiative</span>
           <SocialLinks size={16} className="-mr-1.5" linkClass="text-white hover:bg-white/15" />
         </div>
       </div>
+      */}
       <Header />
       <main id="main" className="block min-h-[60vh]">
         <Outlet />
