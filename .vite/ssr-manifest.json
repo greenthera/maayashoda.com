@@ -4,10 +4,10 @@
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/prop-types/index.js?commonjs-module": [],
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/react-dom/client.js?commonjs-es-import": [
-    "/maayashoda.com/assets/client-CACpEMBZ.js"
+    "/maayashoda.com/assets/client-CGYonSSy.js"
   ],
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/react-dom/client.js?commonjs-exports": [
-    "/maayashoda.com/assets/client-CACpEMBZ.js"
+    "/maayashoda.com/assets/client-CGYonSSy.js"
   ],
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/react-dom/index.js?commonjs-es-import": [],
   "\u0000/Users/work/Desktop/Projects/maayashoda.com/node_modules/react-dom/index.js?commonjs-module": [],
@@ -33,7 +33,7 @@
   "node_modules/prop-types/lib/ReactPropTypesSecret.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/maayashoda.com/assets/client-CACpEMBZ.js"
+    "/maayashoda.com/assets/client-CGYonSSy.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -51,64 +51,61 @@
   "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.BhGKpaqQ.mjs": [],
   "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.C1RTs5UA.mjs": [],
   "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.CoMLbIiW.mjs": [
-    "/maayashoda.com/assets/AnimatedWords-Dp58HLuA.js"
+    "/maayashoda.com/assets/AnimatedWords-Dwme7kgX.js"
   ],
   "src/components/forms/EnquiryForm.tsx": [
-    "/maayashoda.com/assets/EnquiryForm-C4BgtCnw.js"
+    "/maayashoda.com/assets/EnquiryForm-0pRp6Wg3.js"
   ],
   "src/components/forms/contactGoogleForm.ts": [
-    "/maayashoda.com/assets/EnquiryForm-C4BgtCnw.js"
-  ],
-  "src/components/forms/donorGoogleForm.ts": [
-    "/maayashoda.com/assets/EnquiryForm-C4BgtCnw.js"
+    "/maayashoda.com/assets/EnquiryForm-0pRp6Wg3.js"
   ],
   "src/components/forms/fields.tsx": [
-    "/maayashoda.com/assets/EnquiryForm-C4BgtCnw.js"
+    "/maayashoda.com/assets/EnquiryForm-0pRp6Wg3.js"
   ],
   "src/components/forms/googleFormSubmit.ts": [
-    "/maayashoda.com/assets/EnquiryForm-C4BgtCnw.js"
+    "/maayashoda.com/assets/EnquiryForm-0pRp6Wg3.js"
   ],
   "src/components/layout/Footer.tsx": [],
   "src/components/layout/Header.tsx": [],
   "src/components/layout/Layout.tsx": [],
   "src/components/layout/LoadingBar.tsx": [],
   "src/components/layout/PageHead.tsx": [
-    "/maayashoda.com/assets/AnimatedWords-Dp58HLuA.js"
+    "/maayashoda.com/assets/AnimatedWords-Dwme7kgX.js"
   ],
   "src/components/layout/ScrollManager.tsx": [],
   "src/components/ui/Accordion.tsx": [
-    "/maayashoda.com/assets/Accordion-M89zCLgC.js"
+    "/maayashoda.com/assets/Accordion-D5B9O9w_.js"
   ],
   "src/components/ui/AnimatedWords.tsx": [
-    "/maayashoda.com/assets/AnimatedWords-Dp58HLuA.js"
+    "/maayashoda.com/assets/AnimatedWords-Dwme7kgX.js"
   ],
   "src/components/ui/Button.tsx": [
-    "/maayashoda.com/assets/AnimatedWords-Dp58HLuA.js"
+    "/maayashoda.com/assets/AnimatedWords-Dwme7kgX.js"
   ],
   "src/components/ui/Eyebrow.tsx": [
-    "/maayashoda.com/assets/Eyebrow-BdYXQMhn.js"
+    "/maayashoda.com/assets/Eyebrow-DvbEYYoE.js"
   ],
   "src/components/ui/GalleryLightbox.tsx": [
-    "/maayashoda.com/assets/HomePage-BIsUUJG4.js"
+    "/maayashoda.com/assets/HomePage-jXVGXBF1.js"
   ],
   "src/components/ui/Marquee.tsx": [
-    "/maayashoda.com/assets/HomePage-BIsUUJG4.js"
+    "/maayashoda.com/assets/HomePage-jXVGXBF1.js"
   ],
   "src/components/ui/PartnerCard.tsx": [
-    "/maayashoda.com/assets/HomePage-BIsUUJG4.js"
+    "/maayashoda.com/assets/HomePage-jXVGXBF1.js"
   ],
   "src/components/ui/Reveal.tsx": [
-    "/maayashoda.com/assets/Reveal-BBKGMWPz.js"
+    "/maayashoda.com/assets/Reveal-CoYdhBZk.js"
   ],
   "src/components/ui/Section.tsx": [
-    "/maayashoda.com/assets/Section-bGxkLiLy.js"
+    "/maayashoda.com/assets/Section-81SXl2r6.js"
   ],
   "src/components/ui/SocialLinks.tsx": [],
   "src/components/ui/StepList.tsx": [
-    "/maayashoda.com/assets/StepList-CuHrJuK5.js"
+    "/maayashoda.com/assets/StepList-DtUkGUSd.js"
   ],
   "src/components/ui/VanScene.tsx": [
-    "/maayashoda.com/assets/VanScene-Co8utYQS.js"
+    "/maayashoda.com/assets/VanScene-C9maugar.js"
   ],
   "src/content/en.ts": [],
   "src/content/gu.ts": [],
@@ -118,46 +115,46 @@
     "/maayashoda.com/assets/partnerAssets-DfM2tkQT.js"
   ],
   "src/hooks/useInView.ts": [
-    "/maayashoda.com/assets/Reveal-BBKGMWPz.js"
+    "/maayashoda.com/assets/Reveal-CoYdhBZk.js"
   ],
   "src/i18n/LanguageProvider.tsx": [],
   "src/lib/decor.ts": [
-    "/maayashoda.com/assets/AnimatedWords-Dp58HLuA.js"
+    "/maayashoda.com/assets/AnimatedWords-Dwme7kgX.js"
   ],
   "src/lib/paths.ts": [],
   "src/main.tsx": [],
   "src/pages/AboutPage.tsx": [
-    "/maayashoda.com/assets/AboutPage-DcmuqwMk.js"
+    "/maayashoda.com/assets/AboutPage-CuPLJ4oq.js"
   ],
   "src/pages/ContactPage.tsx": [
-    "/maayashoda.com/assets/ContactPage-HnUVQKHd.js"
+    "/maayashoda.com/assets/ContactPage-a1V0NgbX.js"
   ],
   "src/pages/DonorPage.tsx": [
-    "/maayashoda.com/assets/DonorPage-BA_MUUDk.js"
+    "/maayashoda.com/assets/DonorPage-DMm0nVST.js"
   ],
   "src/pages/FaqsPage.tsx": [
-    "/maayashoda.com/assets/FaqsPage-DBvkgaya.js"
+    "/maayashoda.com/assets/FaqsPage-B2FzENIi.js"
   ],
   "src/pages/HomePage.tsx": [
-    "/maayashoda.com/assets/HomePage-BIsUUJG4.js"
+    "/maayashoda.com/assets/HomePage-jXVGXBF1.js"
   ],
   "src/pages/LegalPage.tsx": [
-    "/maayashoda.com/assets/LegalPage-js4KpAlp.js"
+    "/maayashoda.com/assets/LegalPage-DMxPKMnp.js"
   ],
   "src/pages/NotFoundPage.tsx": [
-    "/maayashoda.com/assets/NotFoundPage-DYIPUKAs.js"
+    "/maayashoda.com/assets/NotFoundPage-03Ex5D85.js"
   ],
   "src/pages/PartnersPage.tsx": [
-    "/maayashoda.com/assets/PartnersPage-dIijqCyq.js"
+    "/maayashoda.com/assets/PartnersPage-5nH0m728.js"
   ],
   "src/pages/SupportPage.tsx": [
-    "/maayashoda.com/assets/SupportPage-F0wKTsGv.js"
+    "/maayashoda.com/assets/SupportPage-CROLrUqH.js"
   ],
   "src/pages/ThankYouPage.tsx": [
-    "/maayashoda.com/assets/ThankYouPage-CSXNChnh.js"
+    "/maayashoda.com/assets/ThankYouPage-B-2y6Vug.js"
   ],
   "src/pages/VanPage.tsx": [
-    "/maayashoda.com/assets/VanPage-CIEPi_2n.js"
+    "/maayashoda.com/assets/VanPage-CVbKwNPq.js"
   ],
   "src/routes.tsx": [],
   "src/styles/index.css": []
